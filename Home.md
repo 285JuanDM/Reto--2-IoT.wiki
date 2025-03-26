@@ -52,10 +52,6 @@ El proyecto se dividirá en **tres fases**, asignando tareas específicas a cada
 - Se realizará la **integración del sistema completo**, resolviendo errores y ajustando el funcionamiento del hardware y software.
 - Se validará la operación del sistema en **condiciones reales** y se documentará el desempeño para su presentación final.
 
-## 🔐 Uso Responsable de la Plataforma
-- Se restringe el acceso al **"Tablero de Control"** únicamente a **personal autorizado**.
-- Queda prohibida la **manipulación indebida** del sistema que pueda afectar su desempeño.
-
 ## 🔄 Evaluación y Mejora Continua
 - Se establecerán **reuniones periódicas** para evaluar el rendimiento del sistema y considerar mejoras tecnológicas futuras.
 
